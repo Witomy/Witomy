@@ -2,23 +2,14 @@
 
   <h1>Wilmer Mondragón Hernández</h1>
 
-  <!-- Título animado estilo terminal (parámetros corregidos para evitar corrupción de &center) -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?center=true&amp;vCenter=true&amp;font=JetBrains+Mono&amp;weight=700&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=38BDF8&amp;width=820&amp;lines=Backend+%26+Full-Stack+Systems+Engineer;Linux+Infrastructure+%E2%80%A2+Docker+%26+Cloudflare+Zero+Trust;Security+by+Design+%E2%80%A2+ISO%2FIEC+27001+Aligned;Building+Resilient%2C+High-Availability+%26+Automated+Systems" alt="Typing SVG" />
-  </a>
+  <!-- Título animado estilo terminal -->
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?center=true&amp;vCenter=true&amp;font=JetBrains+Mono&amp;weight=700&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=38BDF8&amp;width=820&amp;lines=Backend+%26+Full-Stack+Systems+Engineer;Linux+Infrastructure+%E2%80%A2+Docker+%26+Cloudflare+Zero+Trust;Security+by+Design+%E2%80%A2+ISO%2FIEC+27001+Aligned;Building+Resilient%2C+High-Availability+%26+Automated+Systems" alt="Typing SVG" /></a>
 
   <br />
 
-  <!-- Cuadrícula visual simétrica (2 filas x 9 iconos = 18 iconos nativos con soporte Dark/Light) -->
-  <!-- Nota: si deseas incluir Fedora y MariaDB en este mismo bloque cuadrado, puedes cambiar el dominio a https://go-skill-icons.vercel.app/api/icons?i=linux,debian,fedora,bash,docker,nginx,cloudflare,mariadb,mysql,redis,nodejs,ts,js,express,java,react,vite,tailwind&perline=9 -->
+  <!-- Cuadrícula visual simétrica (2 filas x 9 iconos = 18 iconos) -->
   <p align="center">
-    <a href="#tech-stack">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,debian,bash,docker,nginx,cloudflare,mysql,redis,git,nodejs,ts,js,express,java,react,vite,tailwind,githubactions&amp;perline=9&amp;theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux,debian,bash,docker,nginx,cloudflare,mysql,redis,git,nodejs,ts,js,express,java,react,vite,tailwind,githubactions&amp;perline=9&amp;theme=light" />
-        <img src="https://skillicons.dev/icons?i=linux,debian,bash,docker,nginx,cloudflare,mysql,redis,git,nodejs,ts,js,express,java,react,vite,tailwind,githubactions&amp;perline=9" alt="Tech Stack Icons" />
-      </picture>
-    </a>
+    <a href="#tech-stack"><img src="https://skillicons.dev/icons?i=linux,debian,bash,docker,nginx,cloudflare,mysql,redis,git,nodejs,ts,js,express,java,react,vite,tailwind,githubactions&amp;perline=9" alt="Tech Stack Icons" /></a>
   </p>
 
   <!-- Navegación rápida -->
@@ -32,18 +23,11 @@
     <a href="#contacto"><strong>Contacto</strong></a>
   </p>
 
-  <!-- Badges de contacto (LinkedIn con SVG embebido tras su retiro de Simple Icons) y contador de visitas -->
+  <!-- Badges de contacto y contador de visitas -->
   <p align="center">
-    <a href="https://www.linkedin.com/in/wilmer-mondragon-hernandez" target="_blank" rel="noopener noreferrer">
-      <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn" />
-    </a>
-    <a href="https://github.com/Witomy" target="_blank" rel="noopener noreferrer">
-      <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-    </a>
-    <a href="mailto:wmondragonh2001@gmail.com">
-      <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=Witomy&amp;label=PROFILE%20VIEWS&amp;color=0e75b6&amp;style=for-the-badge" alt="Profile Views" />
+    <a href="https://www.linkedin.com/in/wilmer-mondragon-hernandez" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+    <a href="https://github.com/Witomy" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+    <a href="mailto:wmondragonh2001@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
   </p>
 
 </div>
